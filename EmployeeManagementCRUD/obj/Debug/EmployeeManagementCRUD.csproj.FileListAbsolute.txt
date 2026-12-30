@@ -1,0 +1,9 @@
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\bin\Debug\EmployeeManagementCRUD.exe.config
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\bin\Debug\EmployeeManagementCRUD.exe
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\bin\Debug\EmployeeManagementCRUD.pdb
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.csproj.AssemblyReference.cache
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.Form1.resources
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.csproj.GenerateResource.cache
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.csproj.CoreCompileInputs.cache
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.exe
+C:\Users\prono\OneDrive\Desktop\Semester 5\FINAL\OOP2\OOP2_ROLE_WITH_SESSION\OOP2_ROLE_WITH_SESSION\EmployeeManagementCRUD\obj\Debug\EmployeeManagementCRUD.pdb
